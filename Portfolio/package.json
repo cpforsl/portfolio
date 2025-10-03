@@ -1,0 +1,12 @@
+{
+  "name": "cforslund-portfolio",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "bootstrap": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
